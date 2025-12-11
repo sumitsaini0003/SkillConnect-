@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swaraj Internship Platform</title>
+    <link rel="stylesheet" href="layout.css">
+</head>
+<body>
+    <header>
+        <h1>SkillConnect - AI-Powered Internship Recommendations</h1>
+    </header>
+
+    <section class="form-container">
+        <h2>Register & Upload Resume</h2>
+        <form id="uploadForm">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="specialization">Specialization:</label>
+            <select id="specialization" name="specialization">
+                <option value="ai">Artificial Intelligence</option>
+                <option value="cybersecurity">Cybersecurity</option>
+                <option value="data-science">Data Science</option>
+                <option value="software-engineering">Software Engineering</option>
+            </select>
+
+            <label for="resume">Upload Resume (PDF only):</label>
+            <input type="file" id="resume" name="resume" accept=".pdf" required>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <section class="recommendations">
+        <h2>Recommended Internships</h2>
+        <ul id="internship-list">
+            <!-- AI-recommended internships will be displayed here -->
+        </ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
